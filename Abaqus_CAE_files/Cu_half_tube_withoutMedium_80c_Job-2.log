@@ -1,0 +1,19 @@
+Analysis initiated from SIMULIA established products
+Abaqus JOB Cu_half_tube_withoutMedium_80c_Job-2
+Abaqus Learning Edition 2025
+Begin Analysis Input File Processor
+03/12/2025 12:25:11 AM
+Run pre.exe
+03/12/2025 12:25:14 AM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+03/12/2025 12:25:14 AM
+Run standard.exe
+03/12/2025 12:25:16 AM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+03/12/2025 12:25:16 AM
+Run SMASimUtility.exe
+03/12/2025 12:25:16 AM
+End SIM Wrap-up
+Abaqus JOB Cu_half_tube_withoutMedium_80c_Job-2 COMPLETED

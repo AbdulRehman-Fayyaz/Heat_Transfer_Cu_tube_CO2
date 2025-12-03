@@ -1,0 +1,19 @@
+Analysis initiated from SIMULIA established products
+Abaqus JOB Cu_tube_with_thermal_paste_Medium_80c_Job-3
+Abaqus Learning Edition 2025
+Begin Analysis Input File Processor
+03/12/2025 12:52:48 AM
+Run pre.exe
+03/12/2025 12:52:50 AM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+03/12/2025 12:52:50 AM
+Run standard.exe
+03/12/2025 12:52:52 AM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+03/12/2025 12:52:52 AM
+Run SMASimUtility.exe
+03/12/2025 12:52:52 AM
+End SIM Wrap-up
+Abaqus JOB Cu_tube_with_thermal_paste_Medium_80c_Job-3 COMPLETED

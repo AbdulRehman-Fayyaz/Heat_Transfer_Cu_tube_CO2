@@ -1,0 +1,19 @@
+Analysis initiated from SIMULIA established products
+Abaqus JOB Cu_tube_with_single_layer_kapton_Medium_60c_Job-11
+Abaqus Learning Edition 2025
+Begin Analysis Input File Processor
+03/12/2025 01:59:01 AM
+Run pre.exe
+03/12/2025 01:59:04 AM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+03/12/2025 01:59:04 AM
+Run standard.exe
+03/12/2025 01:59:06 AM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+03/12/2025 01:59:06 AM
+Run SMASimUtility.exe
+03/12/2025 01:59:06 AM
+End SIM Wrap-up
+Abaqus JOB Cu_tube_with_single_layer_kapton_Medium_60c_Job-11 COMPLETED
