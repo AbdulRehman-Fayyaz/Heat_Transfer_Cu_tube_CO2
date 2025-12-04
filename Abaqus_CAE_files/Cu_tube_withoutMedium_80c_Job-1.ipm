@@ -1,7 +1,7 @@
 <?xml version="1.0"?><msgwrapper><Started><phase type="symconst">BATCHPRE_PHASE</phase><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName><clientHost type="string">Lenovo-X1</clientHost><handle type="integer">0</handle></Started>
 <Odb_File><file type="string">D:\all_Hiwi working\Hiwi IKE working files\Heat_Transfer_Cu_tube_CO2\Abaqus_CAE_files\Cu_tube_withoutMedium_80c_Job-1.odb</file><phase type="symconst">BATCHPRE_PHASE</phase><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName></Odb_File>
 <Completed><message type="string">Analysis phase complete</message><phase type="symconst">BATCHPRE_PHASE</phase><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName></Completed>
-<Started><phase type="symconst">STANDARD_PHASE</phase><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName><clientHost type="string">Lenovo-X1</clientHost><handle type="integer">35076</handle></Started>
+<Started><phase type="symconst">STANDARD_PHASE</phase><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName><clientHost type="string">Lenovo-X1</clientHost><handle type="integer">41624</handle></Started>
 <Step><stepId type="integer">1</stepId><phase type="symconst">STANDARD_PHASE</phase><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName></Step>
 <Odb_Frame><step type="integer">0</step><frame type="integer">0</frame><phase type="symconst">STANDARD_PHASE</phase><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName></Odb_Frame>
 <MEMORY_ESTIMATE><memory type="float">25</memory><phase type="symconst">STANDARD_PHASE</phase><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName></MEMORY_ESTIMATE>
@@ -11,4 +11,4 @@
 <Status><step type="integer">1</step><increment type="integer">1</increment><attempts type="integer">1</attempts><severe type="integer">0</severe><equilibrium type="integer">1</equilibrium><iterations type="integer">1</iterations><totalTime type="float">1</totalTime><stepTime type="float">1</stepTime><timeIncrement type="float">1</timeIncrement><phase type="symconst">STANDARD_PHASE</phase><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName></Status>
 <End_Step><stepId type="integer">1</stepId><phase type="symconst">STANDARD_PHASE</phase><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName></End_Step>
 <Completed><message type="string">Analysis phase complete</message><phase type="symconst">STANDARD_PHASE</phase><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName></Completed>
-<JOB_COMPLETED><time type="string">Wed Dec  3 00:55:49 2025</time><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName></JOB_COMPLETED></msgwrapper>
+<JOB_COMPLETED><time type="string">Wed Dec  3 11:55:02 2025</time><jobName type="string">Cu_tube_withoutMedium_80c_Job-1</jobName></JOB_COMPLETED></msgwrapper>
