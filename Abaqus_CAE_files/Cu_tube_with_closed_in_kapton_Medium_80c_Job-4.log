@@ -2,18 +2,18 @@ Analysis initiated from SIMULIA established products
 Abaqus JOB Cu_tube_with_closed_in_kapton_Medium_80c_Job-4
 Abaqus Learning Edition 2025
 Begin Analysis Input File Processor
-03/12/2025 01:10:30 AM
+06/12/2025 04:22:05 PM
 Run pre.exe
-03/12/2025 01:10:33 AM
+06/12/2025 04:22:08 PM
 End Analysis Input File Processor
 Begin Abaqus/Standard Analysis
-03/12/2025 01:10:33 AM
+06/12/2025 04:22:08 PM
 Run standard.exe
-03/12/2025 01:10:35 AM
+06/12/2025 04:22:11 PM
 End Abaqus/Standard Analysis
 Begin SIM Wrap-up
-03/12/2025 01:10:35 AM
+06/12/2025 04:22:11 PM
 Run SMASimUtility.exe
-03/12/2025 01:10:35 AM
+06/12/2025 04:22:11 PM
 End SIM Wrap-up
 Abaqus JOB Cu_tube_with_closed_in_kapton_Medium_80c_Job-4 COMPLETED

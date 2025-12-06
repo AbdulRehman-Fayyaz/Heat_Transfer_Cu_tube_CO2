@@ -1,6 +1,6 @@
 1
 
-   Abaqus Learning Edition 2025                                  Date 03-Dec-2025   Time 01:52:06
+   Abaqus Learning Edition 2025                                  Date 06-Dec-2025   Time 16:21:37
    
 
                                                                                  
@@ -93,17 +93,17 @@
         NUMBER OF EQUATIONS:  888
         NUMBER OF RHS:        1
         NUMBER OF FLOPS:      2.837e+05
-        SOLVER ELAPSED TIME:  9ms
+        SOLVER ELAPSED TIME:  11ms
 
                CONVERGENCE CHECKS FOR EQUILIBRIUM ITERATION     1
 
 
- AVERAGE HEAT FLUX                  0.736       TIME AVG. HEAT FLUX   0.736    
- LARGEST RESIDUAL HEAT FLUX         3.064E-14   AT NODE         77   DOF 11
+ AVERAGE HEAT FLUX                   2.89       TIME AVG. HEAT FLUX    2.89    
+ LARGEST RESIDUAL HEAT FLUX        -2.958E-13   AT NODE        204   DOF 11
    INSTANCE: CU_TUBE_PART-1-1                                                                
- LARGEST INCREMENT OF TEMP.          20.3       AT NODE        245   DOF 11
+ LARGEST INCREMENT OF TEMP.          59.4       AT NODE        245   DOF 11
    INSTANCE: CU_TUBE_PART-1-1                                                                
- LARGEST CORRECTION TO TEMP.         20.3       AT NODE        245   DOF 11
+ LARGEST CORRECTION TO TEMP.         59.4       AT NODE        245   DOF 11
    INSTANCE: CU_TUBE_PART-1-1                                                                
           THE HEAT FLUX EQUILIBRIUM RESPONSE WAS LINEAR IN THIS INCREMENT
 

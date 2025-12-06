@@ -1,6 +1,6 @@
 1
 
-   Abaqus Learning Edition 2025                                  Date 03-Dec-2025   Time 11:54:56
+   Abaqus Learning Edition 2025                                  Date 06-Dec-2025   Time 16:23:09
    
 
 
@@ -76,13 +76,13 @@
 
 
      JOB TIME SUMMARY
-       USER TIME (SEC)      =     0.60    
-       SYSTEM TIME (SEC)    =     0.20    
-       TOTAL CPU TIME (SEC) =     0.80    
+       USER TIME (SEC)      =     0.40    
+       SYSTEM TIME (SEC)    =     0.30    
+       TOTAL CPU TIME (SEC) =     0.70    
        WALLCLOCK TIME (SEC) =            1
 1
 
-   Abaqus Learning Edition 2025                                  Date 03-Dec-2025   Time 11:55:00
+   Abaqus Learning Edition 2025                                  Date 06-Dec-2025   Time 16:23:11
    
 
                                                                                                STEP    1  INCREMENT    1
@@ -148,7 +148,7 @@
 
 
      JOB TIME SUMMARY
-       USER TIME (SEC)      =     0.50    
-       SYSTEM TIME (SEC)    =     0.50    
-       TOTAL CPU TIME (SEC) =      1.0    
+       USER TIME (SEC)      =     0.20    
+       SYSTEM TIME (SEC)    =     0.20    
+       TOTAL CPU TIME (SEC) =     0.40    
        WALLCLOCK TIME (SEC) =            0

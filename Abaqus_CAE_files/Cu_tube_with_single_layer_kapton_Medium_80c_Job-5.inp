@@ -1936,13 +1936,13 @@ single_layer_kapton_Part-2-1.near_Cu_Surf-1, Cu_tube_Part-1-1.groove_Surf-3
 ** 
 ** Interaction: H2O_groove_Int-3
 *Sfilm
-_PickedSurf12, F, 10., 13.4963
+_PickedSurf12, F, 10., 1.58672
 ** Interaction: Outer_H2O_Int-2
 *Sfilm
-Cu_tube_Part-1-1.H2O_Surf-2, F, 10., 13.4963
+Cu_tube_Part-1-1.H2O_Surf-2, F, 10., 1.58672
 ** Interaction: inner_CO2_Int-1
 *Sfilm
-Cu_tube_Part-1-1.CO2_Surf-1, F, 80., 0.182382
+Cu_tube_Part-1-1.CO2_Surf-1, F, 80., 43.7717
 ** 
 ** OUTPUT REQUESTS
 ** 

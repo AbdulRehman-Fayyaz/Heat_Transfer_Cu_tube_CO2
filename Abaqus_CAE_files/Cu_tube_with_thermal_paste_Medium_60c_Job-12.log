@@ -2,18 +2,18 @@ Analysis initiated from SIMULIA established products
 Abaqus JOB Cu_tube_with_thermal_paste_Medium_60c_Job-12
 Abaqus Learning Edition 2025
 Begin Analysis Input File Processor
-03/12/2025 02:02:57 AM
+06/12/2025 04:22:35 PM
 Run pre.exe
-03/12/2025 02:03:00 AM
+06/12/2025 04:22:37 PM
 End Analysis Input File Processor
 Begin Abaqus/Standard Analysis
-03/12/2025 02:03:00 AM
+06/12/2025 04:22:37 PM
 Run standard.exe
-03/12/2025 02:03:03 AM
+06/12/2025 04:22:39 PM
 End Abaqus/Standard Analysis
 Begin SIM Wrap-up
-03/12/2025 02:03:03 AM
+06/12/2025 04:22:39 PM
 Run SMASimUtility.exe
-03/12/2025 02:03:03 AM
+06/12/2025 04:22:40 PM
 End SIM Wrap-up
 Abaqus JOB Cu_tube_with_thermal_paste_Medium_60c_Job-12 COMPLETED

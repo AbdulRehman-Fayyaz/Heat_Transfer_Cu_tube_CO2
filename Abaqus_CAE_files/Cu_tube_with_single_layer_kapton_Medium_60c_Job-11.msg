@@ -1,6 +1,6 @@
 1
 
-   Abaqus Learning Edition 2025                                  Date 03-Dec-2025   Time 01:59:05
+   Abaqus Learning Edition 2025                                  Date 06-Dec-2025   Time 16:22:16
    
 
                                                                                  
@@ -98,12 +98,12 @@
                CONVERGENCE CHECKS FOR EQUILIBRIUM ITERATION     1
 
 
- AVERAGE HEAT FLUX                  0.669       TIME AVG. HEAT FLUX   0.669    
- LARGEST RESIDUAL HEAT FLUX         2.864E-14   AT NODE        765   DOF 11
+ AVERAGE HEAT FLUX                   2.68       TIME AVG. HEAT FLUX    2.68    
+ LARGEST RESIDUAL HEAT FLUX         3.375E-13   AT NODE        110   DOF 11
    INSTANCE: CU_TUBE_PART-1-1                                                                
- LARGEST INCREMENT OF TEMP.          19.7       AT NODE         26   DOF 11
+ LARGEST INCREMENT OF TEMP.          59.3       AT NODE        153   DOF 11
    INSTANCE: CU_TUBE_PART-1-1                                                                
- LARGEST CORRECTION TO TEMP.         19.7       AT NODE         26   DOF 11
+ LARGEST CORRECTION TO TEMP.         59.3       AT NODE        153   DOF 11
    INSTANCE: CU_TUBE_PART-1-1                                                                
           THE HEAT FLUX EQUILIBRIUM RESPONSE WAS LINEAR IN THIS INCREMENT
 
@@ -137,8 +137,8 @@
 
 
      JOB TIME SUMMARY
-       USER TIME (SEC)      =     0.20    
-       SYSTEM TIME (SEC)    =     0.10    
-       TOTAL CPU TIME (SEC) =     0.30    
+       USER TIME (SEC)      =     0.60    
+       SYSTEM TIME (SEC)    =     0.30    
+       TOTAL CPU TIME (SEC) =     0.90    
        WALLCLOCK TIME (SEC) =            0
        MEMORY PEAK (GB)     =            0

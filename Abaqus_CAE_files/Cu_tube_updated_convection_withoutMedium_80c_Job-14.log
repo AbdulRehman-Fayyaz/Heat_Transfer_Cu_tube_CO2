@@ -1,0 +1,19 @@
+Analysis initiated from SIMULIA established products
+Abaqus JOB Cu_tube_updated_convection_withoutMedium_80c_Job-14
+Abaqus Learning Edition 2025
+Begin Analysis Input File Processor
+06/12/2025 04:21:27 PM
+Run pre.exe
+06/12/2025 04:21:29 PM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+06/12/2025 04:21:29 PM
+Run standard.exe
+06/12/2025 04:21:31 PM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+06/12/2025 04:21:31 PM
+Run SMASimUtility.exe
+06/12/2025 04:21:31 PM
+End SIM Wrap-up
+Abaqus JOB Cu_tube_updated_convection_withoutMedium_80c_Job-14 COMPLETED
